@@ -1,5 +1,7 @@
 본 문서는 M-CMP프로젝트에서 비용데이터를 가져오기 위한 방법을 설명합니다.
 
+> 참고: AWS에서 MSP(Managed Service Provider)를 통해 관리되는 계정에서 CUR(Cost and Usage Report) 또는 Data Exports를 내려받으려면, payer(admin) 계정에서 적절한 권한을 부여받아야 합니다. payer(admin) 권한을 가진 계정에서 권한을 IAM 정책이나 SCP 등을 통해 명시적으로 부여하지 않으면 CUR 내보내기 기능을 수행하기 어렵습니다. (일반적으로 MSP는 이를 허용하지 않습니다.)
+
 # AWS 비용 수집
 
 해당 과정을 수행하기 위해서는 CUR데이터 추출과, 추출된 데이터에 대하여 수집하는 과정이 필요로 합니다.
